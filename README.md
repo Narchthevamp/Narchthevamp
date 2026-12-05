@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
+  <h1>Greetings Dear Viewer,</h1>
 
-<!--
-**Narchthevamp/Narchthevamp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p>
+    No one does their coding by themselves right now; every code includes a touch of AI.<br>
+    The future is AI, and the people who can't adapt to the situation will be forgotten.<br>
+    Be the one that changes the future.
+  </p>
 
-Here are some ideas to get you started:
+  <p><strong>The World Is Yours.</strong></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <img src="./the-world-is-yours-ship.gif" alt="The World Is Yours" width="500" />
+</div>
